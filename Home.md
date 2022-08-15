@@ -6,8 +6,7 @@ Studieteknik
 [Se målpind](https://github.com/niyazicraft/Studieteknik/wiki/M%C3%A5lpinde)
 
 
-###  Mark Down
-[Tutorial](https://www.markdowntutorial.com/)
+Mark Down: [Tutorial](https://www.markdowntutorial.com/)
 * [Italics and Bold](https://user-images.githubusercontent.com/9840447/184604925-268212a4-5be9-44eb-af95-28705e2086c6.PNG)
 * [Headers](https://user-images.githubusercontent.com/9840447/184604938-e45532a3-b9ca-44f3-b1ac-aa2a8483fffd.PNG)
 * [Links](https://user-images.githubusercontent.com/9840447/184604960-34f70985-ed83-48ae-8731-db51c6395956.PNG)
