@@ -16,8 +16,8 @@ Studieteknik
 * ![6 1](https://user-images.githubusercontent.com/9840447/184604975-c3e0a35c-561b-485e-8b94-10a0c53598b8.PNG)
 * ![6 2](https://user-images.githubusercontent.com/9840447/184604985-31c7a03e-624b-497d-8001-9c4b9171da86.PNG)
 * ![7](https://user-images.githubusercontent.com/9840447/184605064-72af318d-7d52-460c-a689-ab7cd2496d1c.PNG)
-* ![8](https://user-images.githubusercontent.com/9840447/184605072-0ab3168c-67c8-4ebc-b8b9-fae6a5e345a5.PNG)
+* ![Paragraphs][8](https://user-images.githubusercontent.com/9840447/184605072-0ab3168c-67c8-4ebc-b8b9-fae6a5e345a5.PNG)
 
-#### * [My Burndownchart] (https://github.com/users/niyazicraft/projects/1)
+#### [My Burndownchart] (https://github.com/users/niyazicraft/projects/1)
 
 
